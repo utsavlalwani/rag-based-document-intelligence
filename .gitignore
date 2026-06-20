@@ -1,0 +1,13 @@
+.venv/
+venv/
+env/
+.idea/
+.vscode/
+__pycache__/
+*.py[cod]
+.env
+*.db
+*.sqlite3
+chroma_db/
+.pytest_cache/
+.DS_Store
